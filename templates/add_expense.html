@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Expense</title>
+</head>
+<body>
+    <h2>Add Expense</h2>
+
+    <form method="POST">
+        Amount: <input type="number" name="amount" step="0.01" required><br><br>
+
+        Category:
+        <select name="category">
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Entertainment</option>
+            <option>Shopping</option>
+            <option>Medical</option>
+            <option>Other</option>
+        </select><br><br>
+
+        Date: <input type="date" name="date" required><br><br>
+
+        <button type="submit">Save Expense</button>
+    </form>
+
+    <br>
+    <a href="/">Back</a>
+</body>
+</html>

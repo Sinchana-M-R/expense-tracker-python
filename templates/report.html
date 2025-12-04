@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report</title>
+</head>
+<body>
+    <h2>Monthly Report</h2>
+
+    <h3>Total Spending: ₹{{ total }}</h3>
+
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Category</th>
+            <th>Spent</th>
+            <th>Budget</th>
+            <th>Status</th>
+        </tr>
+
+        {% for cat, spent, budget in categories %}
+        <tr>
+            <td>{{ cat }}</td>
+            <td>{{ spent }}</td>
+            <td>{{ budget }}</td>
+            <td>
+                {% if spent > budget %}
+                ❌ Exceeded
+                {% else %}
+                ✔ Within Limit
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/">Back</a>
+</body>
+</html>
